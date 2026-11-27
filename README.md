@@ -3,10 +3,10 @@
 **Minhas habilidades:**
 
 ```
-✔︎ Linguagens de Programação: JavaScript, TypeScript
+✔︎ Linguagem de Programação: JavaScript, TypeScript
 ✔︎ Automação de Testes: Playwright
-✔︎ Testes de Software: End-to-End (E2E)
-✔︎ Padrões de Projeto: Page Object Model (POM)
+✔︎ Teste de Software: End-to-End (E2E)
+✔︎ Padrão de Projeto: Page Object Model (POM)
 ✔︎ Controle de Versão: Git, GitHub
 ```
 <a href ="https://www.linkedin.com/in/miguelsperle">
