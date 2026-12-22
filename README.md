@@ -1,6 +1,6 @@
 ## Olá! Bem-vindo(a) ao meu perfil!
 
-**Minhas habilidades:**
+**Habilidades Técnicas:**
 
 ```
 ✔︎ Linguagens: JavaScript e TypeScript
