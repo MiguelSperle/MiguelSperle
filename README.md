@@ -5,7 +5,7 @@
 ```
 ✔︎ Linguagens: JavaScript e TypeScript
 ✔︎ Testes: Playwright, Testes End-to-End (E2E) e Testes de API
-✔︎ Padrões e práticas: Page Object Model (POM), fixtures e teardown
+✔︎ Padrões e práticas: Page Object Model (POM), Fixtures e Teardown
 ✔︎ Controle de Versão: Git, GitHub e GitHub Actions
 ```
 <a href ="https://www.linkedin.com/in/miguelsperle">
